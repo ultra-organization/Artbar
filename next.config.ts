@@ -11,13 +11,13 @@ const CSP = [
   // static performance; only local dev needs eval for tooling.
   // The booking host serves embed.js, the auto-resize listener for the booking iframe widgets.
   // Keep painta.co temporarily for older published embed URLs.
-  `script-src 'self' 'unsafe-inline'${isDevelopment ? " 'unsafe-eval'" : ''} https://va.vercel-scripts.com https://www.googletagmanager.com https://googleads.g.doubleclick.net https://www.googleadservices.com https://booking.artbar.co.jp https://painta.co`,
+  `script-src 'self' 'unsafe-inline'${isDevelopment ? " 'unsafe-eval'" : ''} https://va.vercel-scripts.com https://www.googletagmanager.com https://googleads.g.doubleclick.net https://www.googleadservices.com https://connect.facebook.net https://booking.artbar.co.jp https://painta.co`,
   // Tailwind injects inline style attributes; Google Fonts CSS is loaded by ThemeInjector.
   `style-src 'self' 'unsafe-inline' https://fonts.googleapis.com`,
   `img-src 'self' data: blob: https:`,
   `media-src 'self' data: blob: https:`,
   `font-src 'self' data: https://fonts.gstatic.com`,
-  `connect-src 'self' https://vitals.vercel-insights.com https://www.googletagmanager.com https://www.google-analytics.com https://region1.google-analytics.com https://analytics.google.com https://stats.g.doubleclick.net https://ad.doubleclick.net https://googleads.g.doubleclick.net https://www.googleadservices.com https://www.google.com https://www.google.co.jp`,
+  `connect-src 'self' https://vitals.vercel-insights.com https://www.googletagmanager.com https://www.google-analytics.com https://region1.google-analytics.com https://analytics.google.com https://stats.g.doubleclick.net https://ad.doubleclick.net https://googleads.g.doubleclick.net https://www.googleadservices.com https://www.google.com https://www.google.co.jp https://connect.facebook.net https://www.facebook.com`,
   // Google Maps embeds on /locations and booking widgets served from Artbar's Painta tenant.
   // Keep painta.co temporarily for any older embed URLs still present in published content.
   `frame-src https://www.google.com https://maps.google.com https://www.googletagmanager.com https://booking.artbar.co.jp https://tickets.artbar.co.jp https://painta.co`,

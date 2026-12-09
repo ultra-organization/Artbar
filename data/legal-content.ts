@@ -69,19 +69,26 @@ export const legalPages = {
             ],
           },
           {
-            heading: '5. Data Security',
+            heading: '5. Cookies, Analytics and Advertising',
+            body: [
+              'Our website uses Google Analytics (through Google Tag Manager) and the Meta Pixel (Facebook and Instagram) to understand how the site is used and to measure and improve our ads. These tools use cookies and similar technologies to record the pages you view, along with your IP address and browser information, and share this with Google and Meta. Google and Meta may process this information outside Japan.',
+              'You can block or delete cookies in your browser settings, and you can manage the ads you see in your Facebook or Instagram ad settings. Our booking site has its own cookie settings, explained in its privacy policy.',
+            ],
+          },
+          {
+            heading: '6. Data Security',
             body: [
               'We implement appropriate technical and organizational measures to protect your personal information from unauthorized access, disclosure, alteration, or destruction.',
             ],
           },
           {
-            heading: '6. Data Retention',
+            heading: '7. Data Retention',
             body: [
               'We retain your personal information for as long as necessary to fulfill the purposes outlined in this Privacy Policy, unless a longer retention period is required or permitted by law.',
             ],
           },
           {
-            heading: '7. Your Rights',
+            heading: '8. Your Rights',
             body: ['You have the right to:'],
             list: [
               'Access your personal information.',
@@ -93,13 +100,13 @@ export const legalPages = {
             ],
           },
           {
-            heading: '8. Changes to This Privacy Policy',
+            heading: '9. Changes to This Privacy Policy',
             body: [
               'We may update this Privacy Policy from time to time. Any changes will be posted on our website with the updated effective date.',
             ],
           },
           {
-            heading: '9. Contact Us',
+            heading: '10. Contact Us',
             body: [
               'If you have any questions or concerns about this Privacy Policy or our data practices, please contact us at:',
               'Artbar, 7-2 Daikanyama-cho, Shibuya-ku, Tokyo 〒150-0034, Tokyo, Japan',
@@ -152,19 +159,26 @@ export const legalPages = {
             ],
           },
           {
-            heading: '5. データセキュリティ',
+            heading: '5. Cookie・アクセス解析・広告について',
+            body: [
+              '当ウェブサイトでは、サイトの利用状況の把握と広告の効果測定・改善のため、Google アナリティクス（Google タグマネージャー経由）および Meta ピクセル（Facebook・Instagram）を利用しています。これらのツールは Cookie 等の技術を使い、閲覧したページ、IP アドレスおよびブラウザ情報を記録し、Google および Meta と共有します。Google および Meta はこれらの情報を日本国外で処理する場合があります。',
+              'Cookie はブラウザの設定でブロックまたは削除できます。また、表示される広告は Facebook または Instagram の広告設定から管理できます。予約サイトの Cookie 設定については、予約サイトのプライバシーポリシーをご覧ください。',
+            ],
+          },
+          {
+            heading: '6. データセキュリティ',
             body: [
               '当社は、お客様の個人情報を不正アクセス、開示、改ざん、破壊から保護するために、適切な技術的および組織的対策を実施します。',
             ],
           },
           {
-            heading: '6. データの保持',
+            heading: '7. データの保持',
             body: [
               '当社は、本プライバシーポリシーに記載されている目的を達成するために必要な期間、お客様の個人情報を保持します。ただし、法律により長い保持期間が要求または許可されている場合はこの限りではありません。',
             ],
           },
           {
-            heading: '7. お客様の権利',
+            heading: '8. お客様の権利',
             body: ['お客様には以下の権利があります：'],
             list: [
               'お客様の個人情報にアクセスする権利',
@@ -176,13 +190,13 @@ export const legalPages = {
             ],
           },
           {
-            heading: '8. 本プライバシーポリシーの変更',
+            heading: '9. 本プライバシーポリシーの変更',
             body: [
               '当社は、本プライバシーポリシーを随時更新することがあります。変更があった場合は、更新された発効日と共に当社のウェブサイトに掲載されます。',
             ],
           },
           {
-            heading: '9. お問い合わせ',
+            heading: '10. お問い合わせ',
             body: [
               '本プライバシーポリシーまたは当社のデータ慣行についてご質問やご懸念がある場合は、下記までご連絡ください：',
               'Artbar Tokyo, 7-2 Daikanyama-cho, Shibuya-ku, Tokyo 〒150-0034, 東京, 日本',
